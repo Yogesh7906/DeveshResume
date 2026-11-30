@@ -574,7 +574,7 @@ export const EDUCATION_ITEMS: readonly EducationItem[] = [
   {
     id: "mba-marketing",
     index: "01",
-    institution: "INSTITUTION TO BE PROVIDED",
+    institution: "LOVELY PROFESSIONAL UNIVERSITY",
     degree: "Master of Business Administration (MBA)",
     specialization: "Specialization: Marketing",
     boardOrUniversity: "First Year, Currently Pursuing",

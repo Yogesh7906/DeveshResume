@@ -118,7 +118,7 @@ async function generateResumePdf() {
     [
       "Master of Business Administration (MBA) - Marketing",
       "2026 onwards",
-      "First Year, Currently Pursuing  |  Institution: To be provided",
+      "First Year, Currently Pursuing  |  Lovely Professional University",
     ],
     [
       "Bachelor of Pharmacy (B.Pharm) - Rajiv Academy for Pharmacy",
